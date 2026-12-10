@@ -1,0 +1,134 @@
+
+/* Pengaturan dasar halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1fa;
+    color: #333;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Judul aplikasi */
+h1 {
+    color: #6c3baa;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Judul bagian */
+h3 {
+    color: #6c3baa;
+    margin-top: 30px;
+}
+
+/* Form transaksi */
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Input dan pilihan */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Tombol simpan */
+button {
+    background-color: #7546b8;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #59318f;
+}
+
+/* Tabel transaksi */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #7546b8;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+h2 {
+    color: #6c3baa;
+}
+h5 {
+    color: #6c3baa;
+    font-weight: bold;
+}
+
+h3 {
+    color: #6c3baa;
+}
+
+button {
+    background-color: #6c3baa !important;
+    color: white !important;
+    border: none;
+}
+
+button:hover {
+    background-color: #512888 !important;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #6c3baa;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+tr:hover td {
+    background-color: #f5effc;
+}
