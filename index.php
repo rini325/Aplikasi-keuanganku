@@ -138,25 +138,41 @@ $saldo = $totalPemasukan - $totalPengeluaran;
                         </tr>
                     </thead>
 
-                    <tbody>
+                    
+<tbody>
 
-                    <?php
-                    $no = 1;
+    <?php
+    $no = 1;
 
-                    while ($data = mysqli_fetch_assoc($daftarTransaksi)) {
-                    ?>
+    if (mysqli_num_rows($daftarTransaksi) > 0) {
 
-                        <tr>
-                            <td><?= $no++ ?></td>
-                            <td><?= htmlspecialchars($data['jenis']) ?></td>
-                            <td>Rp <?= number_format($data['nominal'], 0, ',', '.') ?></td>
-                            <td><?= htmlspecialchars($data['keterangan']) ?></td>
-                            <td><?= htmlspecialchars($data['tanggal']) ?></td>
-                        </tr>
+        while ($data = mysqli_fetch_assoc($daftarTransaksi)) {
+    ?>
 
-                    <?php } ?>
+        <tr>
+            <td><?= $no++ ?></td>
+            <td><?= htmlspecialchars($data['jenis']) ?></td>
+            <td>Rp <?= number_format($data['nominal'], 0, ',', '.') ?></td>
+            <td><?= htmlspecialchars($data['keterangan']) ?></td>
+            <td><?= htmlspecialchars($data['tanggal']) ?></td>
+        </tr>
 
-                    </tbody>
+    <?php
+        }
+
+    } else {
+    ?>
+
+        <tr>
+            <td colspan="5" class="text-center">
+                Belum ada transaksi.
+            </td>
+        </tr>
+
+    <?php } ?>
+
+</tbody>
+
 
                 </table>
 
