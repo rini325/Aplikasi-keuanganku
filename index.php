@@ -1,5 +1,4 @@
 
-
 <?php
 
 require_once "koneksi.php";
@@ -81,41 +80,48 @@ $saldo = $totalPemasukan - $totalPengeluaran;
 
             <h5 class="mb-3">Tambah Transaksi</h5>
 
-            <form action="proses.php" method="POST">
+            
+<form action="proses.php" method="POST">
 
-                <div class="mb-3">
-                    <label class="form-label">Jenis Transaksi</label>
-                    <select name="jenis" class="form-select" required>
-                        <option value="">Pilih Jenis</option>
-                        <option value="Pemasukan">Pemasukan</option>
-                        <option value="Pengeluaran">Pengeluaran</option>
-                    </select>
-                </div>
+    <div class="mb-3">
+        <label class="form-label">Jenis Transaksi</label>
+        <select name="jenis" class="form-select" required>
+            <option value="">Pilih Jenis</option>
+            <option value="Pemasukan">Pemasukan</option>
+            <option value="Pengeluaran">Pengeluaran</option>
+        </select>
+    </div>
 
-                <div class="mb-3">
-                    <label class="form-label">Nominal</label>
-                    <input type="number" name="nominal"
-                           class="form-control" min="1" required>
-                </div>
+    <div class="mb-3">
+        <label class="form-label">Nominal</label>
+        <input type="number" name="nominal"
+               class="form-control"
+               min="1" max="9999999999"
+               step="1"
+               placeholder="Masukkan nominal"
+               required>
+    </div>
 
-                <div class="mb-3">
-                    <label class="form-label">Keterangan</label>
-                    <input type="text" name="keterangan"
-                           class="form-control" required>
-                </div>
+    <div class="mb-3">
+        <label class="form-label">Keterangan</label>
+        <input type="text" name="keterangan"
+               class="form-control"
+               maxlength="255"
+               placeholder="Contoh: Uang makan"
+               required>
+    </div>
 
-                <div class="mb-3">
-                    <label class="form-label">Tanggal</label>
-                    <input type="date" name="tanggal"
-                           class="form-control" required>
-                </div>
+    <div class="mb-3">
+        <label class="form-label">Tanggal</label>
+        <input type="date" name="tanggal"
+               class="form-control" required>
+    </div>
 
-                <button type="submit" class="btn btn-primary">
-                    Simpan Transaksi
-                </button>
+    <button type="submit" class="btn btn-primary">
+        Simpan Transaksi
+    </button>
 
-            </form>
-
+</form>
         </div>
     </div>
 
